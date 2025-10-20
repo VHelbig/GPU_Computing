@@ -1,0 +1,3 @@
+32 blocks 3ms-3.78ms
+1 block 2.56ms-2.88ms
+512 blocks 2.73 ms-3.38ms

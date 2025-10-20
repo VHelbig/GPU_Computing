@@ -1,0 +1,6 @@
+/user/8/helbigv/Documents/GPU_Computing/CGPU-Fall2025-Lab2/build/CMakeFiles/gemm_cpu.dir
+/user/8/helbigv/Documents/GPU_Computing/CGPU-Fall2025-Lab2/build/CMakeFiles/measure_cpu.dir
+/user/8/helbigv/Documents/GPU_Computing/CGPU-Fall2025-Lab2/build/CMakeFiles/gemm_cuda.dir
+/user/8/helbigv/Documents/GPU_Computing/CGPU-Fall2025-Lab2/build/CMakeFiles/measure_cuda.dir
+/user/8/helbigv/Documents/GPU_Computing/CGPU-Fall2025-Lab2/build/CMakeFiles/edit_cache.dir
+/user/8/helbigv/Documents/GPU_Computing/CGPU-Fall2025-Lab2/build/CMakeFiles/rebuild_cache.dir

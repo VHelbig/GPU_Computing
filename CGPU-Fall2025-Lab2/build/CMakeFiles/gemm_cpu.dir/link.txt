@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/gemm_cpu.dir/main_cpu.cxx.o -o gemm_cpu  /usr/lib/gcc/x86_64-linux-gnu/13/libgomp.so /usr/lib/x86_64-linux-gnu/libpthread.a 
